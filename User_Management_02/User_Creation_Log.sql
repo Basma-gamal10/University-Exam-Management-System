@@ -1,7 +1,7 @@
 -- =========================================================
 -- UserCreationLog.sql
 -- Logs database user creation events
--- Run as SYSTEM
+-- Run as USER1
 -- =========================================================
 
 -- Create the log table if it does not already exist
